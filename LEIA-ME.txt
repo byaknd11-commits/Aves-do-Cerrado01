@@ -1,0 +1,24 @@
+SITE: AVES DO CERRADO
+
+Arquivos:
+- index.html: página inicial.
+- aves.html: catálogo interativo.
+- style.css: estilos das duas páginas.
+- app.js: busca, filtros, ordenação, resumo e favoritos.
+- dados.json: 12 registros de aves.
+- robots.txt e sitemap.xml: arquivos para publicação.
+- SEO.md: palavras-chave, decisões e tabela de avaliação.
+- assets/: favicon, imagem Open Graph e ilustrações WebP.
+
+PARA TESTAR:
+1. Extraia todos os arquivos mantendo as pastas.
+2. Abra a pasta em um editor como VS Code.
+3. Execute com Live Server (recomendado), pois o catálogo usa fetch para ler dados.json.
+4. Acesse index.html e clique em "Catálogo de aves".
+
+ANTES DE PUBLICAR:
+Troque https://seudominio.com pelo endereço real do site em:
+index.html, aves.html, robots.txt e sitemap.xml.
+
+OBSERVAÇÃO:
+As imagens são ilustrações estilizadas criadas para o projeto. O campo ameacada é informativo e está marcado como false nos registros iniciais; confirme a situação de cada espécie em uma fonte oficial antes de apresentar isso como dado científico.

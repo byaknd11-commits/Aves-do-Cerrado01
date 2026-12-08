@@ -1,0 +1,242 @@
+[
+  {
+    "id": 1,
+    "nome": "Tucano-toco",
+    "nome_cientifico": "Ramphastos toco",
+    "grupo": "Voadora",
+    "porte_cm": 56,
+    "ameacada": false,
+    "bioma": "Cerrado",
+    "tags": [
+      "bico grande",
+      "frugívora",
+      "dispersão de sementes"
+    ],
+    "habitat": {
+      "ambiente": "Matas de galeria e áreas abertas com árvores",
+      "atividade": "Diurna"
+    },
+    "imagem": "assets/aves/tucano-toco.webp",
+    "alt": "Ilustração estilizada de um tucano-toco"
+  },
+  {
+    "id": 2,
+    "nome": "Arara-canindé",
+    "nome_cientifico": "Ara ararauna",
+    "grupo": "Voadora",
+    "porte_cm": 85,
+    "ameacada": false,
+    "bioma": "Cerrado",
+    "tags": [
+      "azul e amarela",
+      "sementes",
+      "frutos"
+    ],
+    "habitat": {
+      "ambiente": "Buritizais, matas e áreas com palmeiras",
+      "atividade": "Diurna"
+    },
+    "imagem": "assets/aves/arara-caninde.webp",
+    "alt": "Ilustração estilizada de uma arara-canindé"
+  },
+  {
+    "id": 3,
+    "nome": "Ema",
+    "nome_cientifico": "Rhea americana",
+    "grupo": "Terrestre",
+    "porte_cm": 150,
+    "ameacada": false,
+    "bioma": "Cerrado",
+    "tags": [
+      "não voa",
+      "pernas longas",
+      "onívora"
+    ],
+    "habitat": {
+      "ambiente": "Campos e cerrados abertos",
+      "atividade": "Diurna"
+    },
+    "imagem": "assets/aves/ema.webp",
+    "alt": "Ilustração estilizada de uma ema"
+  },
+  {
+    "id": 4,
+    "nome": "Seriema",
+    "nome_cientifico": "Cariama cristata",
+    "grupo": "Terrestre",
+    "porte_cm": 90,
+    "ameacada": false,
+    "bioma": "Cerrado",
+    "tags": [
+      "canto forte",
+      "corredora",
+      "insetos"
+    ],
+    "habitat": {
+      "ambiente": "Campos, pastagens e cerrados abertos",
+      "atividade": "Diurna"
+    },
+    "imagem": "assets/aves/seriema.webp",
+    "alt": "Ilustração estilizada de uma seriema"
+  },
+  {
+    "id": 5,
+    "nome": "Carcará",
+    "nome_cientifico": "Caracara plancus",
+    "grupo": "Voadora",
+    "porte_cm": 60,
+    "ameacada": false,
+    "bioma": "Cerrado",
+    "tags": [
+      "rapinante",
+      "oportunista",
+      "voo planado"
+    ],
+    "habitat": {
+      "ambiente": "Áreas abertas, campos e bordas de mata",
+      "atividade": "Diurna"
+    },
+    "imagem": "assets/aves/carcara.webp",
+    "alt": "Ilustração estilizada de um carcará"
+  },
+  {
+    "id": 6,
+    "nome": "Coruja-buraqueira",
+    "nome_cientifico": "Athene cunicularia",
+    "grupo": "Voadora",
+    "porte_cm": 23,
+    "ameacada": false,
+    "bioma": "Cerrado",
+    "tags": [
+      "olhos grandes",
+      "toca",
+      "insetos"
+    ],
+    "habitat": {
+      "ambiente": "Campos e áreas abertas com solo escavável",
+      "atividade": "Diurna e crepuscular"
+    },
+    "imagem": "assets/aves/coruja-buraqueira.webp",
+    "alt": "Ilustração estilizada de uma coruja-buraqueira"
+  },
+  {
+    "id": 7,
+    "nome": "João-de-barro",
+    "nome_cientifico": "Furnarius rufus",
+    "grupo": "Voadora",
+    "porte_cm": 19,
+    "ameacada": false,
+    "bioma": "Cerrado",
+    "tags": [
+      "ninho de barro",
+      "insetívora",
+      "casal"
+    ],
+    "habitat": {
+      "ambiente": "Áreas abertas, jardins e bordas de mata",
+      "atividade": "Diurna"
+    },
+    "imagem": "assets/aves/joao-de-barro.webp",
+    "alt": "Ilustração estilizada de um joão-de-barro"
+  },
+  {
+    "id": 8,
+    "nome": "Bem-te-vi",
+    "nome_cientifico": "Pitangus sulphuratus",
+    "grupo": "Voadora",
+    "porte_cm": 22,
+    "ameacada": false,
+    "bioma": "Cerrado",
+    "tags": [
+      "peito amarelo",
+      "canto",
+      "insetos"
+    ],
+    "habitat": {
+      "ambiente": "Matas, áreas urbanas e ambientes abertos",
+      "atividade": "Diurna"
+    },
+    "imagem": "assets/aves/bem-te-vi.webp",
+    "alt": "Ilustração estilizada de um bem-te-vi"
+  },
+  {
+    "id": 9,
+    "nome": "Pica-pau-do-campo",
+    "nome_cientifico": "Colaptes campestris",
+    "grupo": "Voadora",
+    "porte_cm": 32,
+    "ameacada": false,
+    "bioma": "Cerrado",
+    "tags": [
+      "pica-pau",
+      "formigas",
+      "áreas abertas"
+    ],
+    "habitat": {
+      "ambiente": "Campos e cerrados com árvores esparsas",
+      "atividade": "Diurna"
+    },
+    "imagem": "assets/aves/pica-pau-do-campo.webp",
+    "alt": "Ilustração estilizada de um pica-pau-do-campo"
+  },
+  {
+    "id": 10,
+    "nome": "Colhereiro",
+    "nome_cientifico": "Platalea ajaja",
+    "grupo": "Voadora",
+    "porte_cm": 80,
+    "ameacada": false,
+    "bioma": "Cerrado e áreas úmidas",
+    "tags": [
+      "bico em forma de colher",
+      "áreas alagadas",
+      "peixes"
+    ],
+    "habitat": {
+      "ambiente": "Lagoas, brejos e áreas alagadas",
+      "atividade": "Diurna"
+    },
+    "imagem": "assets/aves/colhereiro.webp",
+    "alt": "Ilustração estilizada de um colhereiro"
+  },
+  {
+    "id": 11,
+    "nome": "Anu-preto",
+    "nome_cientifico": "Crotophaga ani",
+    "grupo": "Voadora",
+    "porte_cm": 36,
+    "ameacada": false,
+    "bioma": "Cerrado",
+    "tags": [
+      "preto",
+      "vida em grupo",
+      "insetos"
+    ],
+    "habitat": {
+      "ambiente": "Pastagens, campos e áreas abertas",
+      "atividade": "Diurna"
+    },
+    "imagem": "assets/aves/anu-preto.webp",
+    "alt": "Ilustração estilizada de um anu-preto"
+  },
+  {
+    "id": 12,
+    "nome": "Gavião-carijó",
+    "nome_cientifico": "Rupornis magnirostris",
+    "grupo": "Voadora",
+    "porte_cm": 36,
+    "ameacada": false,
+    "bioma": "Cerrado",
+    "tags": [
+      "rapinante",
+      "poleiros",
+      "pequenos animais"
+    ],
+    "habitat": {
+      "ambiente": "Bordas de mata, campos e áreas rurais",
+      "atividade": "Diurna"
+    },
+    "imagem": "assets/aves/seriema-do-campo.webp",
+    "alt": "Ilustração estilizada de um gavião-carijó"
+  }
+]

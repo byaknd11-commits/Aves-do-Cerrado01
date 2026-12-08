@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Catálogo de aves do Cerrado | Espécies e habitats</title>
+  <meta name="description" content="Pesquise aves do Cerrado, filtre espécies por grupo e ordene os resultados. Veja nomes científicos, habitats e características.">
+  <meta name="keywords" content="catálogo de aves do Cerrado, espécies do Cerrado, habitat das aves">
+  <link rel="canonical" href="https://seudominio.com/aves.html">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Catálogo de aves do Cerrado">
+  <meta property="og:description" content="Pesquise espécies, conheça habitats e salve suas aves favoritas.">
+  <meta property="og:url" content="https://seudominio.com/aves.html">
+  <meta property="og:image" content="https://seudominio.com/assets/og-cerrado.webp">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "CollectionPage",
+    "name": "Catálogo de aves do Cerrado",
+    "url": "https://seudominio.com/aves.html",
+    "description": "Catálogo educativo de aves encontradas no Cerrado e em ambientes associados.",
+    "inLanguage": "pt-BR"
+  }
+  </script>
+  <script src="app.js" defer></script>
+</head>
+<body>
+<header class="topo">
+  <a class="marca" href="index.html">🪶 Aves do Cerrado</a>
+  <nav aria-label="Navegação principal">
+    <a href="index.html">Início</a>
+    <a href="aves.html" aria-current="page">Catálogo de aves</a>
+    <a href="index.html#preservacao">Preservação</a>
+  </nav>
+</header>
+<main class="pagina-catalogo">
+  <section class="titulo-pagina">
+    <p class="sobretitulo">EXPLORE A BIODIVERSIDADE</p>
+    <h1>Catálogo de aves</h1>
+    <p>Pesquise, filtre, organize e salve suas espécies favoritas.</p>
+  </section>
+
+  <section class="filtros" aria-label="Ferramentas para pesquisar aves">
+    <label for="busca">Buscar por nome ou característica</label>
+    <input id="busca" type="search" placeholder="Ex.: tucano, sementes, canto...">
+    <div class="controles">
+      <div><label for="grupo">Filtrar por grupo</label>
+        <select id="grupo"><option value="todos">Todos os grupos</option><option value="Voadora">Aves voadoras</option><option value="Terrestre">Aves terrestres</option></select>
+      </div>
+      <div><label for="ordem">Ordenar resultados</label>
+        <select id="ordem"><option value="nome">Nome (A–Z)</option><option value="porte-maior">Maior porte</option><option value="porte-menor">Menor porte</option></select>
+      </div>
+      <label class="check-favoritos"><input id="so-favoritos" type="checkbox"> Mostrar apenas favoritas</label>
+    </div>
+  </section>
+
+  <section class="resumo" aria-label="Resumo dos resultados">
+    <p id="resumo" aria-live="polite">Carregando dados das aves...</p>
+  </section>
+
+  <section>
+    <h2>Espécies encontradas</h2>
+    <div id="lista-aves" class="cards-aves" aria-live="polite" aria-busy="true"></div>
+    <p id="sem-resultados" class="aviso" hidden>Nenhuma ave encontrada. Tente mudar a busca ou os filtros.</p>
+    <p id="erro" class="aviso erro" role="alert" hidden>Não foi possível carregar os dados. Verifique se o arquivo dados.json está na mesma pasta e tente novamente.</p>
+  </section>
+</main>
+<footer><p>Projeto educativo • Aves do Cerrado</p><p><a href="index.html">Voltar ao início</a></p></footer>
+</body>
+</html>
